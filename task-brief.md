@@ -7,7 +7,8 @@ Build a simple PDF page editor.
 **Users should be able to:**
 - Select a PDF file from their computer
 - View the pages
-- Edit them
+- Edit them (page deletion, highlight text, reorder pages)
+- Download edited pdf
 
 A blank React project with MUI is provided. Use whatever libraries you need.
 
